@@ -1,4 +1,3 @@
-# Sales-Data-Analysis-Dashboard
 # Sales Data Analysis Dashboard
 
 An interactive sales analysis dashboard built in **Microsoft Excel** using the Superstore Sales Dataset, covering US retail transactions from 2014 to 2017.
